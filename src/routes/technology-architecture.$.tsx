@@ -31,6 +31,16 @@ export const Route = createFileRoute("/technology-architecture/$")({
     };
   },
   notFoundComponent: ArchitectureNotFound,
+  errorComponent: () => (
+    <Shell>
+      <div className="mx-auto max-w-3xl px-6 py-24">
+        <h1 className="text-2xl font-semibold">This architecture guidance didn't load</h1>
+        <Link to="/technology-architecture" className="mt-4 inline-block underline">
+          Back to Technology & Architecture
+        </Link>
+      </div>
+    </Shell>
+  ),
   component: ArchitectureDoc,
 });
 
@@ -100,6 +110,7 @@ function ArchitectureDoc() {
             <div className="flex flex-wrap gap-2">
               <Tag>architecture guidance</Tag>
               {doc.status && <Tag>{doc.status}</Tag>}
+              {doc.maturity && <Tag tone="accent">{doc.maturity}</Tag>}
             </div>
             <div className="mt-6">
               <Markdown>{doc.body}</Markdown>
@@ -174,6 +185,9 @@ function ArchitectureDoc() {
             )}
             <section>
               <h2 className="font-semibold">About this page</h2>
+              <p className="mt-3 text-muted-foreground">
+                Owner: {doc.owner?.profession ?? "Not yet recorded"} · Version {doc.version}
+              </p>
               <p className="mt-3 text-muted-foreground">Last reviewed {doc.reviewed}</p>
               <a
                 href={doc.githubPath}

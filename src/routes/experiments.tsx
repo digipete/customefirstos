@@ -10,12 +10,14 @@ export const Route = createFileRoute("/experiments")({
       {
         name: "description",
         content:
-          "Experiments turning uncertainty into evidence, measured by learning per pound invested rather than by success rate.",
+          "Technology helps multidisciplinary teams reduce uncertainty through safe experiments and evidence.",
       },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary_large_image" },
       { property: "og:title", content: "Experiments — CustomerFirst OS" },
       {
         property: "og:description",
-        content: "Learning per pound invested across the CustomerFirst portfolio.",
+        content: "Illustrative experiments, technical contribution and delivery-team context.",
       },
     ],
   }),
@@ -32,12 +34,17 @@ function Experiments() {
       <PageHeader
         eyebrow="Test and learn"
         title="Experiments"
-        lede="Small deliberate tests, each attached to a hypothesis and a decision. We measure learning relative to investment, not the share of experiments that 'succeed'."
+        lede="Technology enables tests of feasibility, integration, data access, security, privacy, performance, AI and sustainability. Not every experiment is technology-owned; these example records retain their wider mission context."
       />
       <div className="mx-auto max-w-7xl px-6 py-10">
         <p className="text-sm text-muted-foreground">
           {done.length} completed · {xs.length - done.length} running · {gbp(spend)} invested ·{" "}
           {gbp(Math.round(spend / learning))} per point of learning
+        </p>
+        <p className="mt-3 text-sm text-muted-foreground">
+          Costs and learning scores cover the illustrative experiment, not specifically technical
+          uncertainty reduction. Disproved hypotheses and decisions not to proceed remain valuable
+          learning.
         </p>
         <ul className="mt-8 divide-y rounded-lg border bg-card">
           {xs.map((x) => {
@@ -55,10 +62,28 @@ function Experiments() {
                   </span>
                 </div>
                 <p className="mt-2 font-medium">{x.name}</p>
+                <p className="mt-1 text-sm text-muted-foreground">
+                  Technology contribution or dependency: not separately recorded · Recorded owner:{" "}
+                  {dataset.people.find((person) => person.id === x.ownerId)?.name ?? x.ownerId}
+                </p>
                 <p className="text-sm text-muted-foreground">
                   {x.description}
                   {x.recommendation ? ` Recommendation: ${x.recommendation}.` : ""}
                 </p>
+                <details className="mt-3 text-sm">
+                  <summary className="cursor-pointer font-medium">
+                    Hypothesis, criteria and confidence
+                  </summary>
+                  <p className="mt-2">
+                    Hypothesis:{" "}
+                    {dataset.hypotheses.find((hypothesis) => hypothesis.id === x.hypothesisId)
+                      ?.statement ?? x.hypothesisId}
+                  </p>
+                  <p className="mt-2">Success criteria: {x.successCriteria}</p>
+                  <p className="mt-2">
+                    Confidence {x.confidence}% · {x.startDate} to {x.endDate ?? "Ongoing"}
+                  </p>
+                </details>
               </li>
             );
           })}

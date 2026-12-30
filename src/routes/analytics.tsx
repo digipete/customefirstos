@@ -1,5 +1,11 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { Shell, PageHeader, Tag } from "@/components/Shell";
+import { dataset } from "@/data/seed";
+import {
+  engagementContext,
+  recurringDependencies,
+  technicalDomainDecisions,
+} from "@/lib/enablement";
 import { healthRankings, flowCadence, decisionVelocity, insightFunnel } from "@/lib/analytics";
 
 export const Route = createFileRoute("/analytics")({
@@ -9,12 +15,15 @@ export const Route = createFileRoute("/analytics")({
       {
         name: "description",
         content:
-          "Portfolio-wide patterns in mission health, delivery flow, decision velocity and insight acceptance — dimension by dimension, never a single RAG score.",
+          "Technology enablement opportunities and wider delivery context, without invented attribution or composite scores.",
       },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary_large_image" },
       { property: "og:title", content: "Analytics — CustomerFirst OS" },
       {
         property: "og:description",
-        content: "How CustomerFirst is learning, deciding and delivering across the portfolio.",
+        content:
+          "Technical domain latency, recorded dependencies and delivery context for technology learning.",
       },
     ],
   }),
@@ -22,6 +31,8 @@ export const Route = createFileRoute("/analytics")({
 });
 
 function Analytics() {
+  const technicalDecisions = decisionVelocity(technicalDomainDecisions(dataset.decisions));
+  const dependencies = recurringDependencies(dataset.missions);
   const health = healthRankings();
   const flow = flowCadence();
   const decisions = decisionVelocity();
@@ -32,11 +43,64 @@ function Analytics() {
       <PageHeader
         eyebrow="Analysis"
         title="Analytics"
-        lede="Patterns across the whole portfolio — where health is fragile, how delivery cadence varies, where decisions are slow and whether insight actually changes the OS. Each dimension is reported separately; there is no single blended score."
+        lede="Understand technology enablement through technical decision domains and recorded engagement context. Wider mission health and flow are contextual, not technology-owned performance. Each dimension stays separate; there is no composite score."
       />
       <div className="mx-auto max-w-7xl space-y-14 px-6 py-12">
         <section>
-          <h2 className="text-2xl font-semibold">Mission health — weakest dimensions first</h2>
+          <h2 className="text-2xl font-semibold">Technical decision domains</h2>
+          <p className="mt-2 text-sm text-muted-foreground">
+            Latency in recorded Architecture, Technology, Data and AI domains. Domain is not
+            evidence of technology decision ownership.
+          </p>
+          <dl className="mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+            {technicalDecisions.map((decision) => (
+              <div key={decision.domain} className="rounded-lg border bg-card p-5">
+                <dt>{decision.domain}</dt>
+                <dd className="mt-2 text-2xl font-semibold">{decision.medianDays ?? "—"} days</dd>
+                <p className="mt-2 text-sm text-muted-foreground">
+                  Median latency · {decision.count} example decisions · {decision.awaitingReview}{" "}
+                  awaiting review
+                </p>
+              </div>
+            ))}
+          </dl>
+        </section>
+        <section>
+          <h2 className="text-2xl font-semibold">Recorded dependencies across engagements</h2>
+          <p className="mt-2 text-sm text-muted-foreground">
+            Exact shared dependency names across example missions. Recurrence does not establish a
+            technical cause; review the underlying records before proposing shared capability.
+          </p>
+          {dependencies.length ? (
+            <ul className="mt-4 space-y-2">
+              {dependencies.map((dependency) => (
+                <li key={dependency.description} className="rounded-lg border p-4">
+                  {dependency.description} · {dependency.missionIds.length} missions
+                </li>
+              ))}
+            </ul>
+          ) : (
+            <p className="mt-4">
+              No exact shared dependency names are recorded across multiple missions.
+            </p>
+          )}
+        </section>
+        <section className="rounded-xl border bg-surface p-6">
+          <h2 className="text-xl font-semibold">What is not yet attributable</h2>
+          <p className="mt-3 text-sm">
+            {dataset.missions.filter((mission) => !engagementContext(mission).archetype).length} of{" "}
+            {dataset.missions.length} example missions have no recorded technology archetype.
+            Technical constraints, technical experiment cadence, cost of technical uncertainty
+            reduction and technology-owned investment are not separately recorded.
+          </p>
+          <p className="mt-3 text-sm text-muted-foreground">
+            Do not infer these from mission names, team members or whole-mission finance. The
+            measures below preserve wider context for supporting delivery; they do not replace
+            organisational performance reporting.
+          </p>
+        </section>
+        <section>
+          <h2 className="text-2xl font-semibold">Mission health — delivery-team context</h2>
           <p className="mt-2 max-w-2xl text-sm text-muted-foreground">
             Mean 1–5 score per dimension across all missions, plus how many missions score it weakly
             (2 or below). Sorted most fragile first.
@@ -65,7 +129,7 @@ function Analytics() {
         </section>
 
         <section>
-          <h2 className="text-2xl font-semibold">Flow economics — delivery cadence</h2>
+          <h2 className="text-2xl font-semibold">Flow economics — wider delivery cadence</h2>
           <p className="mt-2 max-w-2xl text-sm text-muted-foreground">
             Median days to each milestone. Missions that never reached a milestone are counted, not
             hidden.
@@ -127,8 +191,8 @@ function Analytics() {
         <section>
           <h2 className="text-2xl font-semibold">Insight acceptance</h2>
           <p className="mt-2 max-w-2xl text-sm text-muted-foreground">
-            From generated to actioned. The final column asks whether accepted insight actually
-            changed the operating manual.
+            From generated to actioned. Suggestions for changes are shown separately; they do not
+            prove a published change.
           </p>
           <dl className="mt-4 grid gap-6 sm:grid-cols-3 lg:grid-cols-5">
             <Metric label="Generated" value={String(insights.byStatus.Generated)} />
@@ -144,9 +208,9 @@ function Analytics() {
               note={`${insights.accepted} of ${insights.total} accepted or actioned`}
             />
             <Metric
-              label="Accepted → changed the OS"
+              label="Accepted with an OS change suggestion"
               value={`${insights.acceptedWithOsChange} of ${insights.accepted}`}
-              note="Have an osChangeSuggestion"
+              note="Suggestions only — no evidence of a merged or published change"
             />
           </dl>
           <ul className="mt-4 space-y-2">

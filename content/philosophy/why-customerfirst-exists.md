@@ -1,16 +1,16 @@
 ---
 id: cf-why
-title: Why CustomerFirst exists
-description: The purpose behind CustomerFirst and the problem it is set up to solve.
+title: Why CustomerFirst technology exists
+description: "Technology enables multidisciplinary teams to improve public services."
 type: philosophy
 section: philosophy
 status: live
-maturity: established
+maturity: emerging
 owner:
   profession: Leadership
-version: 0.4
+version: 0.6
 created: 2026-02-10
-reviewed: 2026-08-14
+reviewed: 2026-12-30
 applies_to:
   - discovery
   - define
@@ -23,27 +23,25 @@ related:
   - cf-principles
 ---
 
-# Why CustomerFirst exists
+# Why CustomerFirst technology exists
 
-Public services are rarely failing because people lack effort. They fail because the system around them makes good work expensive.
+CustomerFirst exists to improve public services and outcomes for customers. Technology is an enabling profession within that work, not the owner of every profession’s operating model.
 
-## Why we do this
+Our purpose is to remove technical constraints, make experimentation safe and rapid, help teams make informed decisions and develop capabilities that improve future delivery.
 
-Transformation is usually organised around programmes and outputs. Programmes protect plans. Missions protect outcomes. CustomerFirst exists to change services in ways that hold up under evidence, not under presentation.
+## What the OS is for
 
-## What this means for us
+CustomerFirst OS is the evolving operating system for the technology profession within CustomerFirst. It brings together technology principles, practices, standards, decision-making frameworks, reusable approaches and collective learning to support our contribution to multidisciplinary delivery teams.
 
-We organise multidisciplinary teams around customer outcomes, reduce uncertainty deliberately, and treat every mission as a source of learning for the next one.
+## Two different questions
 
-## Good looks like
+- Are delivery teams improving outcomes for customers? The delivery team and CustomerFirst performance reporting answer this.
+- How effectively is technology enabling those teams? This is the primary concern of this OS.
 
-- a named customer outcome behind every piece of work
-- evidence available before large commitments
-- learning that survives the end of a mission
-- the operating model improving because of real delivery
+Customer satisfaction and mission outcome measures provide downstream context. The OS is not a CSAT dashboard or an organisational performance platform.
 
-## Anti-patterns
+## Our measure of effectiveness
 
-- transformation measured by activity volume
-- business cases that never get revisited
-- learning that leaves with the people who left
+Our measure of effectiveness as a technology profession is not simply the technology we build, but what we enable others to achieve.
+
+> Emerging guidance for human review. This is not an agreed mandatory technology policy. Existing metadata identifies the guidance stewardship role, not a newly assigned individual.

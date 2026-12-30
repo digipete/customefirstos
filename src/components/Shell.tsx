@@ -4,15 +4,15 @@ export const OS_VERSION = "0.4.2";
 
 const NAV = [
   { to: "/", label: "Home" },
-  { to: "/how-we-work", label: "How we work" },
+  { to: "/how-we-work", label: "How we enable delivery" },
   { to: "/technology-architecture", label: "Technology & Architecture" },
-  { to: "/missions", label: "Missions" },
+  { to: "/missions", label: "Technology engagements" },
   { to: "/decisions", label: "Decisions" },
   { to: "/experiments", label: "Experiments" },
-  { to: "/patterns", label: "Patterns" },
+  { to: "/patterns", label: "Patterns and capabilities" },
   { to: "/evidence", label: "Evidence" },
   { to: "/insights", label: "Insights" },
-  { to: "/portfolio", label: "Portfolio" },
+  { to: "/portfolio", label: "Technology portfolio" },
   { to: "/analytics", label: "Analytics" },
 ] as const;
 
@@ -54,11 +54,19 @@ export function Shell({ children }: { children: React.ReactNode }) {
         </div>
       </header>
       <main id="main" className="flex-1">
+        <div role="note" className="border-b bg-surface px-6 py-3 text-sm text-muted-foreground">
+          <div className="mx-auto max-w-7xl">
+            <strong className="text-foreground">Public demonstration.</strong> All operational
+            records, people, partners and financial figures are fictional examples, not
+            CustomerFirst performance or technology investment. Guidance is maintained in Markdown
+            on GitHub.
+          </div>
+        </div>
         {children}
       </main>
       <footer className="border-t bg-surface">
         <div className="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-4 px-6 py-8 text-sm text-muted-foreground">
-          <p>CustomerFirst OS — how we think, how we decide, how we deliver and how we learn.</p>
+          <p>CustomerFirst OS — How we enable delivery through technology.</p>
           <p className="font-mono text-xs">
             OS version {OS_VERSION} · knowledge in Markdown on GitHub
           </p>

@@ -1,16 +1,16 @@
 ---
 id: cf-practice-architecture
 title: Architecture
-description: Making structural choices that keep future options open.
+description: "Create confidence in structural decisions without becoming an approval gate."
 type: practice
 section: practices
 status: live
 maturity: emerging
 owner:
   profession: Architecture
-version: 0.4
+version: 0.6
 created: 2026-02-10
-reviewed: 2026-08-14
+reviewed: 2026-12-30
 applies_to:
   - discovery
   - define
@@ -26,28 +26,18 @@ related:
 
 # Architecture
 
-Making structural choices that keep future options open.
+Architecture helps teams frame decisions, understand whole-system consequences and preserve future choice.
 
-## Why we do this
+## In delivery
 
-Architecture shapes decisions that are expensive to reverse later, so the practice is held to a shared standard across every mission.
+Identify the decision, its reversibility and the architectural uncertainty that matters. Consider service context, data, applications, integration, platforms, trust and operations together. Use bounded experiments where prediction is weak.
 
-## What this means for us
+## Useful evidence
 
-Architecture works inside the squad from the start of a mission, contributes hypotheses and evidence, and updates this guidance when missions show it is wrong.
+Capture credible options, dependency maps, trade-offs, experiment results and decision review triggers. Record architecture decisions with ownership and a review date, proportionate to exposure.
 
-## Good looks like
+## Avoid
 
-- involved from Discovery, not invited at Deliver
-- opinions expressed as testable hypotheses
-- standards applied consistently across missions
-- learning written back to the pattern library
+Do not demand a complete design before learning, or turn assurance into a queue. The dedicated Technology & Architecture guidance supplies principles, domains, evidence and assurance lenses; it does not govern other professions.
 
-## Anti-patterns
-
-- Architecture as a review gate at the end
-- standards that exist only in one person's head
-
-## Use the architecture guidance
-
-The Technology & Architecture section provides the shared principles, domains, evidence and assurance model used by every mission.
+> Emerging guidance for human review. This is not an agreed mandatory technology policy. Existing metadata identifies the guidance stewardship role, not a newly assigned individual.

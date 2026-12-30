@@ -1,16 +1,16 @@
 ---
 id: cf-minimum-viable-governance
-title: Minimum Viable Governance
-description: The least governance needed to make good decisions safely.
+title: Minimum viable technology governance
+description: "Support safe technical decisions without creating a parallel approval process."
 type: practice
 section: decisions
 status: live
 maturity: emerging
 owner:
   profession: Governance
-version: 0.4
+version: 0.6
 created: 2026-02-10
-reviewed: 2026-08-14
+reviewed: 2026-12-30
 applies_to:
   - discovery
   - define
@@ -22,25 +22,20 @@ related:
   - cf-decision-framework
 ---
 
-# Minimum Viable Governance
+# Minimum viable technology governance
 
-Governance should increase decision quality and speed at the same time.
+Technology governance improves decision quality and speed within delivery. It is not governance of other professions.
 
-## Why we do this
+## Make authority explicit
 
-Governance that only adds assurance latency transfers risk from the decision to the delivery.
+Agree decision rights, relevant partner obligations and accountable owners. Technology owns some decisions and contributes evidence to others. Commercial, policy, product and wider mission authority remain with their actual owners.
 
-## What this means for us
+## Proportionate assurance
 
-We govern by domain (strategy, commercial, delivery, architecture, technology, data, AI, people, governance, investment), at the smallest forum that holds the evidence.
+Bring the right expertise to the decision. Increase evidence and assurance as exposure, consequence, irreversibility and scale grow. Record trade-offs and review points in existing delivery records.
 
-## Good looks like
+## Improve flow
 
-- assurance attends the mission rather than the mission attending assurance
-- decision latency measured and reviewed
-- risk owned by a person, not a board
+Review decision latency and recurring constraints, not meeting volume. Do not turn the OS into an approval chain, impose undocumented mandatory standards or duplicate partner governance.
 
-## Anti-patterns
-
-- approval chains longer than the work
-- boards that receive information but take no decisions
+> Emerging guidance for human review. This is not an agreed mandatory technology policy. Existing metadata identifies the guidance stewardship role, not a newly assigned individual.

@@ -1,16 +1,16 @@
 ---
 id: cf-pattern-library
-title: Pattern Library
-description: How reusable organisational learning is captured, tested and promoted.
+title: Patterns and reusable capabilities
+description: "Capture reusable technology learning with evidence, context and limits."
 type: standard
 section: patterns
 status: live
 maturity: emerging
 owner:
   profession: Leadership
-version: 0.4
+version: 0.6
 created: 2026-02-10
-reviewed: 2026-08-14
+reviewed: 2026-12-30
 applies_to:
   - discovery
   - define
@@ -23,20 +23,29 @@ related:
   - cf-evidence-standard
 ---
 
-# Pattern Library
+# Patterns and reusable capabilities
 
-A pattern is a reusable response to a recurring situation, supported by evidence from real missions.
+Discover previous approaches before creating something new. A pattern is a reusable response to a recurring situation, supported by evidence; a component or shared capability also needs clear ownership and sustainable operation.
 
-## Status
+## Useful distinctions
 
-- **Candidate** — proposed, observed once
-- **Emerging** — observed in two or three missions
-- **Proven** — independently supported across four or more missions
-- **Retired** — superseded or contradicted by later evidence
+Consider technical architecture patterns, engineering and delivery patterns, integration patterns, reusable technical components, shared technology capabilities, enablement approaches, governance patterns, and anti-patterns. These are possible library categories, not claims that the demonstration records have been classified or implemented.
 
-Patterns get stronger as independent missions accumulate evidence. "Observed in 1 mission" and "supported by evidence from 7 missions" must never look the same.
+## Maturity
 
-## Anti-patterns
+- **Candidate** — proposed and observed once.
+- **Emerging** — observed in two or three missions.
+- **Proven** — independently supported across four or more missions.
+- **Retired** — superseded or contradicted by later evidence.
 
-- patterns promoted by seniority rather than evidence
-- patterns with no context statement, applied everywhere
+Promotion requires human review of the actual evidence, independence, context and limitations. Counts alone cannot establish independent support. Existing example maturity labels are demonstrations, not automatic approvals.
+
+## What to capture
+
+Record the situation, problem, approach, evidence, missions observed, outcomes, confidence, limitations, lessons and review needs. For a reusable component or capability, also clarify maintenance, operational ownership, dependencies and reuse conditions where known.
+
+## Avoid
+
+Speculative entries created to fill a screen, universal claims from a single observation, or promotion by seniority. Retain contradictory evidence and retirement history.
+
+> Emerging guidance for human review. This is not an agreed mandatory technology policy. Existing metadata identifies the guidance stewardship role, not a newly assigned individual.

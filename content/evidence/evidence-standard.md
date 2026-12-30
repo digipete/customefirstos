@@ -24,6 +24,8 @@ related:
 
 # Evidence Standard
 
+Technology uses this evidence and delivery context to support multidisciplinary teams. Wider mission health, costs, value and customer outcomes are not automatically technology-owned or attributed to technology. CustomerFirst performance reporting remains separate.
+
 Evidence may support **or challenge** a hypothesis, decision, outcome, benefit, pattern or insight.
 
 ## Strength

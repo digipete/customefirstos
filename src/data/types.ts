@@ -64,6 +64,14 @@ export interface Person {
   role?: string;
 }
 
+export type TechnologyArchetype = "Forward deployed" | "Product enablement" | "Product incubation";
+
+export interface TechnologyEngagement {
+  archetype?: TechnologyArchetype;
+  summary?: string;
+  ownerId?: string;
+}
+
 export interface Mission {
   id: string;
   slug: string;
@@ -92,6 +100,7 @@ export interface Mission {
     daysToDeliveredOutcome: number | null;
     daysToRealisedValue: number | null;
   };
+  technologyEngagement?: TechnologyEngagement; // Explicitly recorded only; never inferred from mission context.
   osReferences: string[]; // content ids of guidance used
 }
 

@@ -1,16 +1,16 @@
 ---
 id: cf-principles
-title: Principles
-description: Ten principles that guide day-to-day judgement across missions.
+title: Technology principles
+description: "Judgement tools for technology professionals enabling delivery."
 type: principle
 section: philosophy
 status: live
-maturity: established
+maturity: emerging
 owner:
   profession: Leadership
-version: 0.4
+version: 0.6
 created: 2026-02-10
-reviewed: 2026-08-14
+reviewed: 2026-12-30
 applies_to:
   - discovery
   - define
@@ -22,24 +22,21 @@ related:
   - cf-decision-framework
 ---
 
-# Principles
+# Technology principles
 
-Principles exist to help people make good decisions without asking permission.
+These principles help technology professionals exercise judgement within multidisciplinary teams. They do not set standards for other professions.
 
-## The principles
+1. **Start with the customer outcome** and understand the team’s intended change.
+2. **Make technical uncertainty explicit** before committing to an approach.
+3. **Make the smallest safe decision** the evidence allows.
+4. **Experiment deliberately** with bounded exposure, evidence and stop conditions.
+5. **Reuse before inventing**, considering fit, limitations and ownership.
+6. **Preserve future choice** through portability, interoperability and reversible decisions.
+7. **Design trust and operability in**, with security, privacy, accessibility and sustainability considered early.
+8. **Record trade-offs, owners and review dates**, respecting wider mission decision rights.
+9. **Keep knowledge portable** in version-controlled Markdown and open data structures.
+10. **Leave capability stronger**, returning learning to the OS and the partner.
 
-1. **Start with the customer need**, expressed in their words, not ours.
-2. **Make the uncertainty explicit** before choosing an approach.
-3. **Design the smallest useful experiment** that could change our mind.
-4. **Decide with evidence, and record the decision** with its review date.
-5. **Distinguish potential value from realised value**, always.
-6. **Stopping is a valid successful outcome** when evidence disproves the proposition.
-7. **Reuse before you invent**; check the pattern library first.
-8. **Keep knowledge portable**: Markdown in Git, data in open structures.
-9. **Make constraints visible** rather than routing around them quietly.
-10. **Leave the operating system better** than you found it.
+Architecture principles provide a more detailed lens on structural decisions. No principle is a mandatory approval gate.
 
-## Anti-patterns
-
-- principles quoted to win arguments rather than to make decisions
-- principles with no observable behaviour attached
+> Emerging guidance for human review. This is not an agreed mandatory technology policy. Existing metadata identifies the guidance stewardship role, not a newly assigned individual.

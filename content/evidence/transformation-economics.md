@@ -25,7 +25,9 @@ related:
 
 # Transformation Economics
 
-We instrument the economics of transformation itself, not only the economics of the services we change.
+Technology uses this evidence and delivery context to support multidisciplinary teams. Wider mission health, costs, value and customer outcomes are not automatically technology-owned or attributed to technology. CustomerFirst performance reporting remains separate.
+
+Whole-mission economics describe the delivery context. Technology uses this information to understand trade-offs; the OS does not own organisational finance reporting.
 
 ## Investment
 

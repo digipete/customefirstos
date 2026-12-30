@@ -77,23 +77,31 @@ export const SECTION_ORDER = [
 ] as const;
 
 export const SECTION_LABELS: Record<string, string> = {
-  philosophy: "Why we exist",
-  "operating-model": "Operating model",
-  delivery: "Delivery lifecycle",
-  decisions: "Decisions and governance",
-  practices: "Practices",
-  evidence: "Evidence and economics",
-  patterns: "Patterns",
+  philosophy: "Technology philosophy",
+  "operating-model": "Technology organisation and engagement",
+  delivery: "Technology across the delivery lifecycle",
+  decisions: "Technology governance and decision-making",
+  practices: "Technology practices",
+  evidence: "Evidence and delivery context",
+  patterns: "Patterns and reusable capabilities",
   templates: "Templates",
   "technology-architecture": "Technology & Architecture",
 };
 
 export function docsBySection() {
-  return SECTION_ORDER.map((section) => ({
+  const groups = SECTION_ORDER.map((section) => ({
     section,
     label: SECTION_LABELS[section],
-    docs: docs.filter((doc) => doc.section === section),
+    docs: docs.filter((doc) => doc.section === section && doc.type !== "collaboration"),
   })).filter((group) => group.docs.length > 0 && group.section !== "technology-architecture");
+  return [
+    ...groups,
+    {
+      section: "collaboration",
+      label: "Working with other professions",
+      docs: docs.filter((doc) => doc.type === "collaboration"),
+    },
+  ];
 }
 
 export function getDoc(slug: string): Doc | undefined {

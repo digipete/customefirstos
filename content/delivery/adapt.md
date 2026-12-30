@@ -1,16 +1,16 @@
 ---
 id: cf-adapt
-title: Adaptation
-description: Changing course deliberately when the evidence says so.
+title: Technology in adaptation
+description: Change technical approaches when evidence challenges assumptions.
 type: practice
 section: delivery
 status: live
 maturity: emerging
 owner:
   profession: Delivery
-version: 0.4
+version: 0.6
 created: 2026-02-10
-reviewed: 2026-08-14
+reviewed: 2026-12-30
 applies_to:
   - discovery
   - define
@@ -21,25 +21,16 @@ related:
   - cf-lifecycle
 ---
 
-# Adaptation
+# Technology in adaptation
 
-Adaptation is the point of measuring.
+Review technical hypotheses, architecture decisions and engagement arrangements with the delivery team as evidence changes.
 
-## Why we do this
+## Our contribution
 
-Teams that cannot change direction convert learning into sunk cost.
+Explain what should continue, change, be tested again or stop. Record the evidence, accepted trade-offs and review triggers. Check whether the constraint needs a partner, product or wider mission decision.
 
-## What this means for us
+## Valuable learning
 
-We review evidence against hypotheses at defined points and decide to continue, change, scale, pause or stop.
+Stopping an unsupported technical approach protects future delivery. Return disconfirming evidence to guidance and patterns rather than hiding it in replanning.
 
-## Good looks like
-
-- decisions recorded with the evidence that triggered them
-- pivots framed as progress
-- stopped work celebrated when justified
-
-## Anti-patterns
-
-- reviews that only ever conclude continue
-- pivots hidden inside re-planning
+> Emerging technology enablement guidance for review, not a mandatory delivery policy.

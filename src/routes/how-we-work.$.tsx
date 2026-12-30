@@ -44,6 +44,8 @@ export const Route = createFileRoute("/how-we-work/$")({
         { name: "description", content: doc.description },
         { property: "og:title", content: `${doc.title} — CustomerFirst OS` },
         { property: "og:description", content: doc.description },
+        { property: "og:type", content: "article" },
+        { name: "twitter:card", content: "summary_large_image" },
       ],
     };
   },
@@ -59,7 +61,7 @@ export const Route = createFileRoute("/how-we-work/$")({
       <div className="mx-auto max-w-3xl px-6 py-24">
         <h1 className="text-2xl font-semibold">Guidance not found</h1>
         <Link to="/how-we-work" className="mt-4 inline-block underline">
-          Back to How we work
+          Back to How we enable delivery
         </Link>
       </div>
     </Shell>
@@ -77,7 +79,7 @@ function DocPage() {
       <div className="mx-auto grid max-w-7xl gap-12 px-6 py-12 lg:grid-cols-[minmax(0,1fr)_18rem]">
         <article>
           <Link to="/how-we-work" className="text-sm text-muted-foreground underline">
-            ← How we work
+            ← How we enable delivery
           </Link>
           <div className="mt-4 flex flex-wrap gap-2">
             <Tag>{doc.type}</Tag>

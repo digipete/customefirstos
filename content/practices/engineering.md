@@ -1,16 +1,16 @@
 ---
 id: cf-practice-engineering
-title: Engineering
-description: Building services that are safe to change in live use.
+title: Software engineering
+description: "Build services that remain safe to change and sustainable to operate."
 type: practice
 section: practices
 status: live
 maturity: emerging
 owner:
   profession: Engineering
-version: 0.4
+version: 0.6
 created: 2026-02-10
-reviewed: 2026-08-14
+reviewed: 2026-12-30
 applies_to:
   - discovery
   - define
@@ -23,26 +23,24 @@ related:
   - cf-lifecycle
 ---
 
-# Engineering
+# Software engineering
 
-Building services that are safe to change in live use.
+Engineering turns informed choices into working, maintainable service capability.
 
-## Why we do this
+## In delivery
 
-Engineering shapes decisions that are expensive to reverse later, so the practice is held to a shared standard across every mission.
+Deliver thin slices with automated checks appropriate to risk. Make code review, dependency management, reproducible builds, observability, rollback and recovery part of delivery rather than last-minute extras.
 
-## What this means for us
+## Sustainable change
 
-Engineering works inside the squad from the start of a mission, contributes hypotheses and evidence, and updates this guidance when missions show it is wrong.
+Understand who will operate the service, how defects and security updates will be handled, and how a partner can evolve it. Choose modular boundaries and understandable code before unnecessary frameworks.
 
-## Good looks like
+## Useful evidence
 
-- involved from Discovery, not invited at Deliver
-- opinions expressed as testable hypotheses
-- standards applied consistently across missions
-- learning written back to the pattern library
+Use test results, production-like behaviour, incident learning and safe-release observations. Explain technical debt and trade-offs in terms of delivery consequences.
 
-## Anti-patterns
+## Avoid
 
-- Engineering as a review gate at the end
-- standards that exist only in one person's head
+Do not equate code volume with value, assume a prototype is production-ready, or leave support knowledge with a single individual.
+
+> Emerging guidance for human review. This is not an agreed mandatory technology policy. Existing metadata identifies the guidance stewardship role, not a newly assigned individual.

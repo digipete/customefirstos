@@ -1,4 +1,5 @@
 import { marked } from "marked";
+import { TechnologyDiagram } from "./TechnologyDiagram";
 import { useEffect, useId, useRef, useState } from "react";
 import { ArchitectureDiagram, type ArchitectureDiagramKind } from "./ArchitectureDiagram";
 import { GuidanceBlock, type GuidanceTone } from "./GuidanceBlock";
@@ -8,11 +9,13 @@ import { GuidanceBlock, type GuidanceTone } from "./GuidanceBlock";
 type MarkdownPart =
   | { type: "md" | "mermaid"; content: string }
   | { type: "architecture-diagram"; content: ArchitectureDiagramKind }
+  | { type: "technology-model" | "technology-loop"; content: string }
   | { type: "guidance"; content: string; tone: GuidanceTone };
 
 function splitEnhancedBlocks(md: string) {
   const parts: MarkdownPart[] = [];
-  const re = /```(mermaid|architecture-diagram|guidance)(?:\s+([^\n]+))?\n([\s\S]*?)```/g;
+  const re =
+    /```(mermaid|architecture-diagram|guidance|technology-model|technology-loop)(?:\s+([^\n]+))?\n([\s\S]*?)```/g;
   let last = 0;
   let m: RegExpExecArray | null;
   while ((m = re.exec(md))) {
@@ -20,6 +23,7 @@ function splitEnhancedBlocks(md: string) {
     const type = m[1];
     const option = (m[2] ?? "").trim();
     const content = m[3] ?? "";
+    if (type === "technology-model" || type === "technology-loop") parts.push({ type, content });
     if (type === "mermaid") parts.push({ type: "mermaid", content });
     if (type === "architecture-diagram") {
       parts.push({ type: "architecture-diagram", content: option as ArchitectureDiagramKind });
@@ -76,6 +80,14 @@ export function Markdown({ children }: { children: string }) {
   return (
     <div className="prose-cf max-w-[68ch]">
       {parts.map((part, i) => {
+        if (part.type === "technology-model" || part.type === "technology-loop") {
+          return (
+            <TechnologyDiagram
+              key={i}
+              kind={part.type === "technology-model" ? "models" : "loop"}
+            />
+          );
+        }
         if (part.type === "mermaid") return <Mermaid key={i} chart={part.content} />;
         if (part.type === "architecture-diagram") {
           return <ArchitectureDiagram key={i} kind={part.content} />;

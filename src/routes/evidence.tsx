@@ -9,12 +9,14 @@ export const Route = createFileRoute("/evidence")({
       {
         name: "description",
         content:
-          "Every evidence record with an explicit strength, so weak evidence never looks like strong evidence.",
+          "Evidence helps technology and delivery teams reduce uncertainty, with explicit strength and provenance.",
       },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary_large_image" },
       { property: "og:title", content: "Evidence — CustomerFirst OS" },
       {
         property: "og:description",
-        content: "Evidence records, strengths and what they support or challenge.",
+        content: "Supporting and disconfirming evidence for delivery and technical decisions.",
       },
     ],
   }),
@@ -29,7 +31,7 @@ function Evidence() {
       <PageHeader
         eyebrow="Evidence standard"
         title="Evidence"
-        lede="Evidence may support or challenge a hypothesis, a decision, an outcome or a pattern. Strength is always explicit."
+        lede="Use evidence to understand feasibility, technical choices and delivery uncertainty. Supporting and disconfirming evidence matter equally. Wider mission evidence is context, not automatically technology-owned."
       />
       <div className="mx-auto max-w-7xl px-6 py-10">
         <p className="text-sm text-muted-foreground">
@@ -63,6 +65,10 @@ function Evidence() {
                 <p className="mt-2">{x.description}</p>
                 <p className="text-sm text-muted-foreground">
                   Supports: {x.supports.join(", ") || "—"} · source: {x.source}
+                </p>
+                <p className="mt-1 text-sm text-muted-foreground">
+                  Challenges: {x.challenges.join(", ") || "None recorded"} · Confidence{" "}
+                  {x.confidence}%
                 </p>
               </li>
             );

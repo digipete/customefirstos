@@ -24,6 +24,8 @@ related:
 
 # Flow Economics
 
+Technology uses this evidence and delivery context to support multidisciplinary teams. Wider mission health, costs, value and customer outcomes are not automatically technology-owned or attributed to technology. CustomerFirst performance reporting remains separate.
+
 Flow economics measures the speed and cost of learning.
 
 ## Why we do this
@@ -32,7 +34,7 @@ Two missions can spend the same money and produce very different amounts of cert
 
 ## What this means for us
 
-We measure time and cost from mission start to first experiment, meaningful evidence, significant decision, delivered outcome and realised value, plus decision latency and experiment cycle time.
+The wider delivery records measure time and cost from mission start to first experiment, meaningful evidence, significant decision, delivered outcome and realised value, plus decision latency and experiment cycle time.
 
 ## Good looks like
 

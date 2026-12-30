@@ -1,16 +1,16 @@
 ---
 id: cf-deliver
-title: Delivery
-description: Making the change real in live service.
+title: Technology in delivery
+description: Enable safe service change and sustainable operation.
 type: practice
 section: delivery
 status: live
 maturity: emerging
 owner:
   profession: Delivery
-version: 0.4
+version: 0.6
 created: 2026-02-10
-reviewed: 2026-08-14
+reviewed: 2026-12-30
 applies_to:
   - discovery
   - define
@@ -21,25 +21,20 @@ related:
   - cf-lifecycle
 ---
 
-# Delivery
+# Technology in delivery
 
-Delivery is where evidence becomes an operating service.
+Technology helps multidisciplinary teams turn validated approaches into working service capability.
 
-## Why we do this
+## Our contribution
 
-Evidence that never reaches live service produces no value.
+Deliver thin slices with appropriate tests, monitoring and access controls. Make environments, integration, release, rollback, incident response and recovery ready for the actual exposure.
 
-## What this means for us
+## Ownership
 
-We deliver thin slices into live use, with operational readiness treated as part of the work rather than a later phase.
+Agree product and operational ownership with the partner. Explain support needs, maintenance, technical debt and dependencies. Do not assume a prototype is ready for live use or that every engagement ends with a handover.
 
-## Good looks like
+## Wider context
 
-- real users on the real service early
-- support, data and assurance involved from the start
-- rollback and recovery understood
+The delivery team owns its customer outcomes and delivery plan. The OS records technology learning rather than replacing those tools.
 
-## Anti-patterns
-
-- big-bang releases
-- operational readiness discovered at go-live
+> Emerging technology enablement guidance for review, not a mandatory delivery policy.

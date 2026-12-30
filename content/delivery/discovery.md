@@ -1,16 +1,16 @@
 ---
 id: cf-discovery
-title: Discovery
-description: Understanding the problem before committing to a direction.
+title: Technology in discovery
+description: Understand service needs, existing capability and technical uncertainty.
 type: practice
 section: delivery
 status: live
 maturity: emerging
 owner:
   profession: Delivery
-version: 0.4
+version: 0.6
 created: 2026-02-10
-reviewed: 2026-08-14
+reviewed: 2026-12-30
 applies_to:
   - discovery
   - define
@@ -21,25 +21,20 @@ related:
   - cf-lifecycle
 ---
 
-# Discovery
+# Technology in discovery
 
-Discovery is how we replace assumption with understanding.
+Technology works with product, research, service design and operational colleagues to understand the customer problem before proposing a solution.
 
-## Why we do this
+## Our contribution
 
-Most expensive delivery mistakes are made confidently, early, and without contact with users or frontline staff.
+Explore existing services, platforms, interfaces, data availability and access. Make technical and operational assumptions explicit. Help researchers and designers test possibilities safely without taking over their methods.
 
-## What this means for us
+## Evidence to seek
 
-We spend proportionate time understanding demand, failure demand, constraints and existing evidence before defining outcomes.
+Review prior approaches and failures, representative integration behaviour and partner constraints. Distinguish an assumption about technology from evidence about customer need.
 
-## Good looks like
+## Boundaries
 
-- users and frontline staff spoken to directly
-- existing data and prior missions reviewed first
-- assumptions written as testable hypotheses
+The delivery team owns discovery outcomes and priorities. Avoid open-ended technical exploration or a report with no decision to inform.
 
-## Anti-patterns
-
-- discovery that produces a report and no hypotheses
-- open-ended discovery with no cost ceiling
+> Emerging technology enablement guidance for review, not a mandatory delivery policy.

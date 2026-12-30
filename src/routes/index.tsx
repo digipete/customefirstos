@@ -1,59 +1,57 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { Shell } from "@/components/Shell";
-import { portfolioSummary, gbp } from "@/lib/portfolio";
+import { TechnologyDiagram } from "@/components/TechnologyDiagram";
 
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "CustomerFirst OS — how we think, decide, deliver and learn" },
+      { title: "CustomerFirst OS — How we enable delivery through technology" },
       {
         name: "description",
         content:
-          "The living operating system for public-service transformation: guidance, missions, evidence, decisions and cross-mission learning.",
+          "The evolving operating system for the technology profession within CustomerFirst, supporting multidisciplinary delivery teams.",
       },
       { property: "og:title", content: "CustomerFirst OS" },
       {
         property: "og:description",
-        content: "How we think. How we decide. How we deliver. How we learn.",
+        content: "How we enable delivery through technology.",
       },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary_large_image" },
     ],
   }),
   component: Home,
 });
 
-const LOOP = [
-  "Customer need",
-  "Mission",
-  "Decisions",
-  "Experiments",
-  "Evidence",
-  "Outcomes",
-  "Patterns",
-  "OS improvement",
-  "Next mission",
-];
-
 const ENTRIES = [
   {
     to: "/how-we-work",
-    title: "Understand CustomerFirst",
-    body: "Explore the principles and operating model.",
+    title: "Understand how technology supports delivery",
+    body: "Explore our philosophy, engagement models and collaboration guidance.",
+  },
+  {
+    to: "/technology-architecture",
+    title: "Find technology practices, standards and tools",
+    body: "Use architecture guidance and emerging technology practices, not invented mandatory policies.",
+  },
+  {
+    to: "/decisions",
+    title: "Make or record a technical decision",
+    body: "Explore evidence-led decisions and portable templates in GitHub.",
+  },
+  {
+    to: "/patterns",
+    title: "Explore reusable patterns and collective learning",
+    body: "Discover previous approaches, evidence and limitations before creating something new.",
   },
   {
     to: "/missions",
-    title: "Start or explore a mission",
-    body: "Understand how delivery is progressing.",
-  },
-  { to: "/decisions", title: "Make a decision", body: "Use the CustomerFirst Decision Framework." },
-  {
-    to: "/insights",
-    title: "See what we're learning",
-    body: "Explore patterns, evidence and intelligence.",
+    title: "Understand technology’s contribution to missions",
+    body: "Use delivery-team context to understand engagement needs and technical constraints.",
   },
 ] as const;
 
 function Home() {
-  const s = portfolioSummary();
   return (
     <Shell>
       <section className="bg-sidebar text-sidebar-foreground">
@@ -62,24 +60,30 @@ function Home() {
             CustomerFirst OS
           </h1>
           <p className="mt-6 max-w-3xl text-xl text-sidebar-foreground/85 md:text-2xl">
-            How we think. How we decide. How we deliver. How we learn.
+            How we enable delivery through technology.
           </p>
           <p className="mt-8 max-w-2xl text-base text-sidebar-foreground/70">
-            A living operating system rather than a static playbook. It captures how CustomerFirst
-            works, gives teams tools for delivery, and learns from the evidence real missions
-            produce.
+            CustomerFirst OS is the evolving operating system for the technology profession within
+            CustomerFirst. It brings together our technology principles, practices, standards,
+            decision-making frameworks, reusable approaches and collective learning into a shared
+            environment that supports our contribution to multidisciplinary delivery teams.
+          </p>
+          <p className="mt-6 max-w-2xl text-base text-sidebar-foreground/70">
+            We enable safe and rapid experimentation, remove technical constraints and delivery
+            friction, and develop reusable capabilities. Other professions are our collaborators,
+            not subjects of technology governance.
           </p>
         </div>
       </section>
 
       <section className="mx-auto max-w-7xl px-6 py-16">
-        <h2 className="text-2xl font-semibold">Four ways in</h2>
+        <h2 className="text-2xl font-semibold">Find what you need</h2>
         <div className="mt-8 grid gap-px overflow-hidden rounded-xl border bg-border md:grid-cols-2">
           {ENTRIES.map((e) => (
             <Link
               key={e.to}
               to={e.to}
-              className="group bg-card p-8 transition-colors hover:bg-surface"
+              className="group bg-card p-8 transition-colors hover:bg-surface last:md:col-span-2"
             >
               <h3 className="text-xl font-semibold group-hover:underline">{e.title}</h3>
               <p className="mt-2 text-muted-foreground">{e.body}</p>
@@ -90,53 +94,40 @@ function Home() {
 
       <section className="border-y bg-surface">
         <div className="mx-auto max-w-7xl px-6 py-16">
-          <h2 className="text-2xl font-semibold">The loop</h2>
-          <p className="mt-2 max-w-2xl text-muted-foreground">
-            Every mission feeds the operating system, and the operating system makes the next
-            mission better.
+          <h2 className="text-2xl font-semibold">How we deploy technology capability</h2>
+          <p className="mt-3 max-w-3xl text-muted-foreground">
+            Three delivery archetypes, not sequential stages or mandatory team structures.
           </p>
-          <ol className="mt-8 flex flex-wrap items-center gap-2">
-            {LOOP.map((step, i) => (
-              <li key={step} className="flex items-center gap-2">
-                <span className="rounded-md border bg-card px-3 py-2 text-sm font-medium">
-                  {step}
-                </span>
-                {i < LOOP.length - 1 && (
-                  <span aria-hidden className="text-muted-foreground">
-                    →
-                  </span>
-                )}
-              </li>
-            ))}
-          </ol>
+          <TechnologyDiagram kind="models" />
+          <Link
+            to="/how-we-work/$"
+            params={{ _splat: "operating-model/delivery-archetypes" }}
+            className="underline"
+          >
+            Explore the delivery archetypes
+          </Link>
         </div>
       </section>
-
       <section className="mx-auto max-w-7xl px-6 py-16">
-        <h2 className="text-2xl font-semibold">CustomerFirst right now</h2>
-        <dl className="mt-8 grid gap-8 sm:grid-cols-2 lg:grid-cols-4">
-          <Stat label="Active missions" value={String(s.activeMissions)} />
-          <Stat label="Invested to date" value={gbp(s.investment)} />
-          <Stat label="Realised value — Realised" value={gbp(s.value.realised)} />
-          <Stat label="Potential value — Modelled or assumed" value={gbp(s.value.potential)} />
-        </dl>
-        <p className="mt-6 text-sm text-muted-foreground">
-          Potential value is never counted as realised value. See{" "}
-          <Link to="/portfolio" className="underline">
-            the portfolio view
-          </Link>{" "}
-          for value by evidence state.
-        </p>
+        <h2 className="text-2xl font-semibold">Learning strengthens the OS</h2>
+        <TechnologyDiagram kind="loop" />
+        <Link to="/insights" className="underline">
+          Explore collective learning
+        </Link>
+      </section>
+      <section className="border-t bg-surface">
+        <div className="mx-auto max-w-7xl px-6 py-12">
+          <h2 className="text-2xl font-semibold">What we enable others to achieve</h2>
+          <p className="mt-4 max-w-3xl text-muted-foreground">
+            Our measure of effectiveness as a technology profession is not simply the technology we
+            build, but what we enable others to achieve.
+          </p>
+          <p className="mt-4 max-w-3xl text-sm text-muted-foreground">
+            Customer outcomes provide context. CustomerFirst performance reporting remains separate;
+            this OS focuses on how technology enables delivery teams.
+          </p>
+        </div>
       </section>
     </Shell>
-  );
-}
-
-function Stat({ label, value }: { label: string; value: string }) {
-  return (
-    <div>
-      <dt className="text-sm text-muted-foreground">{label}</dt>
-      <dd className="mt-1 font-sans text-4xl font-bold tracking-tight">{value}</dd>
-    </div>
   );
 }

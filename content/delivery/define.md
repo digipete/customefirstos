@@ -1,16 +1,16 @@
 ---
 id: cf-define
-title: Define
-description: Turning understanding into an outcome and a set of testable hypotheses.
+title: Technology in definition
+description: Translate customer outcomes into explicit technical questions and options.
 type: practice
 section: delivery
 status: live
 maturity: emerging
 owner:
   profession: Delivery
-version: 0.4
+version: 0.6
 created: 2026-02-10
-reviewed: 2026-08-14
+reviewed: 2026-12-30
 applies_to:
   - discovery
   - define
@@ -21,25 +21,16 @@ related:
   - cf-lifecycle
 ---
 
-# Define
+# Technology in definition
 
-Define is where a mission commits to what it is trying to change.
+Work with the delivery team to understand the intended outcome, measures and non-goals. Product and delivery colleagues retain their decision rights.
 
-## Why we do this
+## Our contribution
 
-Ambiguous outcomes cause every later argument in the mission.
-
-## What this means for us
-
-We write the outcome, the measures, the primary hypotheses and what evidence would change our minds.
+Identify feasibility assumptions, data dependencies, integration options and constraints. Frame technical hypotheses and the evidence that would change the approach. Explain trade-offs, reversibility and uncertainty without prematurely committing to a platform.
 
 ## Good looks like
 
-- a measurable outcome statement
-- named primary hypotheses with importance and uncertainty
-- explicit non-goals
+A shared problem statement, clear technology contribution, credible alternatives and explicit decision ownership. No technical solution disguised as a customer outcome.
 
-## Anti-patterns
-
-- outcomes written as solutions
-- measures chosen because they are easy to collect
+> Emerging technology enablement guidance for review, not a mandatory delivery policy.

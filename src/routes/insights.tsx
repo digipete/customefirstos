@@ -9,12 +9,14 @@ export const Route = createFileRoute("/insights")({
       {
         name: "description",
         content:
-          "Cross-mission observations with evidence, confidence, a suggested question and a suggested action — reviewed by people before they count.",
+          "Illustrative cross-engagement observations for technology learning, with evidence and human review.",
       },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary_large_image" },
       { property: "og:title", content: "Insights — CustomerFirst OS" },
       {
         property: "og:description",
-        content: "What CustomerFirst is learning about how transformation works.",
+        content: "Learning that can improve technology practices, tooling and reusable capability.",
       },
     ],
   }),
@@ -27,7 +29,7 @@ function Insights() {
       <PageHeader
         eyebrow="Intelligence"
         title="What we're learning"
-        lede="Generated observations across missions. These are observations, not facts: correlation is not causation, and every insight is reviewed by a person before it counts."
+        lede="Explore delivery observations for opportunities to improve technology enablement and reusable capability. These examples are not facts or live AI analysis; correlation is not causation, and suggested OS changes require human-reviewed GitHub changes."
       />
       <ul className="mx-auto max-w-4xl space-y-6 px-6 py-10">
         {dataset.insights.map((i) => (

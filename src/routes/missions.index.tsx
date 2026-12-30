@@ -1,21 +1,23 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { Shell, PageHeader, Tag } from "@/components/Shell";
 import { dataset } from "@/data/seed";
-import { gbp, investment, valueTotals } from "@/lib/portfolio";
+import { engagementContext } from "@/lib/enablement";
 
 export const Route = createFileRoute("/missions/")({
   head: () => ({
     meta: [
-      { title: "Missions — CustomerFirst OS" },
+      { title: "Technology engagements — CustomerFirst OS" },
       {
         name: "description",
         content:
-          "Multidisciplinary missions organised around customer outcomes, shown by lifecycle stage, evidence and confidence rather than percentage complete.",
+          "Fictional mission context for technology engagement, customer outcomes and delivery constraints.",
       },
-      { property: "og:title", content: "Missions — CustomerFirst OS" },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary_large_image" },
+      { property: "og:title", content: "Technology engagements — CustomerFirst OS" },
       {
         property: "og:description",
-        content: "Every mission, its lifecycle stage, evidence and economics.",
+        content: "Explore technology contribution without duplicating mission management.",
       },
     ],
   }),
@@ -35,13 +37,13 @@ function Missions() {
   return (
     <Shell>
       <PageHeader
-        eyebrow="Delivery"
-        title="Missions"
-        lede="Focused multidisciplinary work organised around an outcome. Progress is shown as lifecycle stage, evidence and confidence — never as percentage complete."
+        eyebrow="Delivery-team context"
+        title="Technology engagements"
+        lede="Missions provide the context for technology’s contribution. Wider outcomes, ownership and health belong to the delivery team; technology engagement details remain unknown until recorded."
       />
       <ul className="mx-auto max-w-7xl divide-y px-6 py-4">
         {dataset.missions.map((m) => {
-          const values = valueTotals(dataset.values.filter((v) => v.missionId === m.id));
+          const engagement = engagementContext(m);
           return (
             <li key={m.id} className="py-8">
               <div className="flex flex-wrap items-center gap-2">
@@ -55,26 +57,18 @@ function Missions() {
                 </Link>
               </h2>
               <p className="mt-2 max-w-3xl text-muted-foreground">{m.description}</p>
-              <dl className="mt-4 flex flex-wrap gap-x-10 gap-y-2 text-sm">
+              <dl className="mt-4 grid gap-4 text-sm sm:grid-cols-3">
                 <div>
-                  <dt className="text-muted-foreground">Invested</dt>
-                  <dd className="font-semibold">{gbp(investment(m.id))}</dd>
+                  <dt className="text-muted-foreground">Technology delivery archetype</dt>
+                  <dd>{engagement.archetype ?? "Not yet recorded"}</dd>
                 </div>
                 <div>
-                  <dt className="text-muted-foreground">Potential (assumed/modelled)</dt>
-                  <dd className="font-semibold">{gbp(values.potential)}</dd>
+                  <dt className="text-muted-foreground">Technology contribution</dt>
+                  <dd>{engagement.summary ?? "Not yet recorded"}</dd>
                 </div>
                 <div>
-                  <dt className="text-muted-foreground">Evidenced</dt>
-                  <dd className="font-semibold">{gbp(values.evidenced)}</dd>
-                </div>
-                <div>
-                  <dt className="text-muted-foreground">Realised</dt>
-                  <dd className="font-semibold">{gbp(values.realised)}</dd>
-                </div>
-                <div>
-                  <dt className="text-muted-foreground">Confidence in primary hypothesis</dt>
-                  <dd className="font-semibold">{m.confidence}%</dd>
+                  <dt className="text-muted-foreground">Wider mission hypothesis confidence</dt>
+                  <dd>{m.confidence}% · delivery-team context</dd>
                 </div>
               </dl>
             </li>

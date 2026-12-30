@@ -1,16 +1,16 @@
 ---
 id: cf-practice-delivery-management
-title: Delivery Management
-description: Creating flow and removing constraints.
-type: practice
+title: Working with delivery management
+description: "How technology collaborates with delivery management colleagues."
+type: collaboration
 section: practices
 status: live
 maturity: emerging
 owner:
   profession: Delivery Management
-version: 0.4
+version: 0.6
 created: 2026-02-10
-reviewed: 2026-08-14
+reviewed: 2026-12-30
 applies_to:
   - discovery
   - define
@@ -23,26 +23,16 @@ related:
   - cf-lifecycle
 ---
 
-# Delivery Management
+# Working with delivery management
 
-Creating flow and removing constraints.
+Surface technical constraints, dependencies, uncertainty and recovery options with delivery managers. Make blocked work and decision needs explicit. Delivery managers retain delivery coordination; do not create a duplicate technology project plan.
 
-## Why we do this
+## In the team
 
-Delivery Management shapes decisions that are expensive to reverse later, so the practice is held to a shared standard across every mission.
+Agree the customer outcome, decisions and contribution boundaries together. Involve the discipline early, share assumptions and return learning to the appropriate professional guidance.
 
-## What this means for us
+## Avoid
 
-Delivery Management works inside the squad from the start of a mission, contributes hypotheses and evidence, and updates this guidance when missions show it is wrong.
+Do not treat another profession as a technical approval step or imply the technology OS defines its standards. This page describes our collaboration, not ownership of that profession.
 
-## Good looks like
-
-- involved from Discovery, not invited at Deliver
-- opinions expressed as testable hypotheses
-- standards applied consistently across missions
-- learning written back to the pattern library
-
-## Anti-patterns
-
-- Delivery Management as a review gate at the end
-- standards that exist only in one person's head
+> Emerging guidance for human review. This is not an agreed mandatory technology policy. Existing metadata identifies the guidance stewardship role, not a newly assigned individual.

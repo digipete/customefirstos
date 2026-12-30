@@ -56,3 +56,7 @@ What benefits, costs and constraints would we accept with each option?
 ## Recommendation and review trigger
 
 State the recommendation, evidence, confidence and what would cause the decision to be reviewed.
+
+## Technology enablement context
+
+Use this portable template within the delivery team’s existing records, not a parallel mission-management process. Identify technology’s contribution separately from wider team ownership; keep sensitive material out of the public OS.

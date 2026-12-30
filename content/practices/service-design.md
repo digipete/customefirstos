@@ -1,16 +1,16 @@
 ---
 id: cf-practice-service-design
-title: Service Design
-description: Designing the whole service, including the parts customers never see.
-type: practice
+title: Working with service design
+description: "How technology collaborates with service design colleagues."
+type: collaboration
 section: practices
 status: live
 maturity: emerging
 owner:
   profession: Service Design
-version: 0.4
+version: 0.6
 created: 2026-02-10
-reviewed: 2026-08-14
+reviewed: 2026-12-30
 applies_to:
   - discovery
   - define
@@ -23,26 +23,16 @@ related:
   - cf-lifecycle
 ---
 
-# Service Design
+# Working with service design
 
-Designing the whole service, including the parts customers never see.
+Explore the whole service with service designers, including operational touchpoints and technical possibilities. Make integration and platform constraints visible early. Service design remains distinct from user research and architecture.
 
-## Why we do this
+## In the team
 
-Service Design shapes decisions that are expensive to reverse later, so the practice is held to a shared standard across every mission.
+Agree the customer outcome, decisions and contribution boundaries together. Involve the discipline early, share assumptions and return learning to the appropriate professional guidance.
 
-## What this means for us
+## Avoid
 
-Service Design works inside the squad from the start of a mission, contributes hypotheses and evidence, and updates this guidance when missions show it is wrong.
+Do not treat another profession as a technical approval step or imply the technology OS defines its standards. This page describes our collaboration, not ownership of that profession.
 
-## Good looks like
-
-- involved from Discovery, not invited at Deliver
-- opinions expressed as testable hypotheses
-- standards applied consistently across missions
-- learning written back to the pattern library
-
-## Anti-patterns
-
-- Service Design as a review gate at the end
-- standards that exist only in one person's head
+> Emerging guidance for human review. This is not an agreed mandatory technology policy. Existing metadata identifies the guidance stewardship role, not a newly assigned individual.

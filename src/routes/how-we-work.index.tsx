@@ -5,17 +5,16 @@ import { docsBySection } from "@/lib/content";
 export const Route = createFileRoute("/how-we-work/")({
   head: () => ({
     meta: [
-      { title: "How we work — CustomerFirst OS" },
+      { title: "How we enable delivery — CustomerFirst OS" },
       {
         name: "description",
         content:
-          "Principles, operating model, delivery lifecycle, practices, governance and templates — all canonical Markdown held in GitHub.",
+          "Technology philosophy, engagement, practices, collaboration, governance and templates — canonical Markdown held in GitHub.",
       },
-      { property: "og:title", content: "How we work — CustomerFirst OS" },
+      { property: "og:title", content: "How we enable delivery — CustomerFirst OS" },
       {
         property: "og:description",
-        content:
-          "The CustomerFirst operating manual, written in Markdown and reviewed through Git.",
+        content: "The technology profession’s operating manual, reviewed through Git.",
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
@@ -29,9 +28,9 @@ function HowWeWork() {
   return (
     <Shell>
       <PageHeader
-        eyebrow="Operating manual"
-        title="How we work"
-        lede="Canonical guidance lives as Markdown in GitHub. This is a reading experience for it, not its home."
+        eyebrow="Technology operating manual"
+        title="How we enable delivery"
+        lede="How technology enables multidisciplinary delivery. Guidance lives in GitHub; new proposals are emerging, not agreed mandatory standards."
       />
       <div className="mx-auto max-w-7xl px-6 py-12">
         {groups.map((group) => (

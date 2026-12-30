@@ -24,6 +24,8 @@ related:
 
 # Value Confidence
 
+Technology uses this evidence and delivery context to support multidisciplinary teams. Wider mission health, costs, value and customer outcomes are not automatically technology-owned or attributed to technology. CustomerFirst performance reporting remains separate.
+
 Every value record carries an amount **and** an evidence state.
 
 1. **Assumed** — asserted, no analysis yet
@@ -36,7 +38,7 @@ Every value record carries an amount **and** an evidence state.
 
 ## What this means for us
 
-Potential value is never included in realised-value totals. Portfolio totals are always reported by state, never as one figure.
+Potential value is never included in realised-value totals. Contextual mission portfolio totals are always reported by state, never as one figure.
 
 ## Anti-patterns
 

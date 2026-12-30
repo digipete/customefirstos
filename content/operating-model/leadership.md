@@ -1,16 +1,16 @@
 ---
 id: cf-leadership
-title: Leadership
-description: What leadership does in a mission-based operating model.
+title: Technology leadership
+description: "Remove systemic technical constraints and strengthen capability across engagements."
 type: operating-model
 section: operating-model
 status: live
 maturity: emerging
 owner:
   profession: Leadership
-version: 0.4
+version: 0.6
 created: 2026-02-10
-reviewed: 2026-08-14
+reviewed: 2026-12-30
 applies_to:
   - discovery
   - define
@@ -22,25 +22,20 @@ related:
   - cf-minimum-viable-governance
 ---
 
-# Leadership
+# Technology leadership
 
-Leadership sets direction, removes constraints and makes investment decisions with evidence.
+Technology leadership enables teams to deliver safely and sustainably. It clarifies engagement boundaries, supports professional capability and helps remove repeated constraints across missions and products.
 
-## Why we do this
+## Read the evidence in context
 
-In mission-based delivery leadership adds most value by clarifying outcomes and unblocking systemic constraints, not by reviewing task status.
+Review technical decisions, recurring dependencies, uncertainty reduction and operational readiness. Wider mission health and economics are delivery-team context, not technology-owned performance. Unattributed financial data must not be presented as technology investment or value.
 
-## What this means for us
+## Improve the system
 
-Leaders read the portfolio through evidence strength, value confidence and flow, and ask about learning rather than percentage complete.
+Use repeated evidence to prioritise better tooling, environments, reusable capability and coaching. Ask whether a constraint needs a partner decision rather than a technology escalation.
 
-## Good looks like
+## Avoid reporting theatre
 
-- constraints escalated once and resolved
-- investment decisions revisited on their review date
-- stopped missions treated as good news when justified
+Do not use vanity metrics, composite scores or CSAT reporting as a replacement for understanding technology’s enabling contribution. Keep governance close to decisions, not in a separate queue.
 
-## Anti-patterns
-
-- RAG-status theatre
-- reporting cadence that consumes the delivery it measures
+> Emerging guidance for human review. This is not an agreed mandatory technology policy. Existing metadata identifies the guidance stewardship role, not a newly assigned individual.

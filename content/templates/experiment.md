@@ -43,3 +43,9 @@ Copy this template into your mission folder, or use it directly in GitHub. It is
 ## Notes
 
 Keep the completed experiment in Markdown so it stays readable, reviewable and portable.
+
+## Technology enablement context
+
+Use this portable template within the delivery team’s existing records, not a parallel mission-management process. Identify technology’s contribution separately from wider team ownership; keep sensitive material out of the public OS.
+
+Record the technology contribution or dependency, experiment owner and technical uncertainties where relevant; ownership is not automatically technology’s.

@@ -1,16 +1,16 @@
 ---
 id: cf-test-learn
-title: Test and Learn
-description: Reducing uncertainty through small, deliberate experiments.
+title: Technology in Test and Learn
+description: Help multidisciplinary teams reduce uncertainty through safe experiments.
 type: practice
 section: delivery
 status: live
 maturity: emerging
 owner:
   profession: Delivery
-version: 0.4
+version: 0.6
 created: 2026-02-10
-reviewed: 2026-08-14
+reviewed: 2026-12-30
 applies_to:
   - discovery
   - define
@@ -23,32 +23,20 @@ related:
   - cf-architecture-evidence
 ---
 
-# Test and Learn
+# Technology in Test and Learn
 
-Test and Learn turns uncertainty into evidence.
+Technology enables small, deliberate tests linked to hypotheses and decisions. Not every experiment is owned by technology.
 
-## Why we do this
+## Questions we help explore
 
-Large commitments based on assumptions create unnecessary risk.
+Technical feasibility, integration options, data availability and accessibility, policy or operational constraints, architecture, security, privacy, performance, scalability, AI and service sustainability. Test whether an existing capability can meet the need before creating something new.
 
-## What this means for us
+## Design the intervention
 
-We design the smallest useful experiment capable of changing our understanding, and attach a decision to it in advance.
+Work with the relevant professions to choose a useful method. Make the hypothesis, scope, evidence, confidence, exposure, guardrails and stop conditions explicit. Distinguish the technology contribution from the experiment owner.
 
-## Good looks like
+## Act on learning
 
-- clear hypothesis
-- measurable evidence
-- proportionate investment
-- explicit learning
-- a decision afterwards
+Record supported, partially supported, disproved or inconclusive results and a recommendation. A disproved hypothesis or a decision not to proceed is valuable learning. Use the architecture checklist proportionately, not as an approval form.
 
-## Anti-patterns
-
-- pilots without hypotheses
-- experiments designed to prove an existing opinion
-- tests with no decision attached
-
-## Architecture prompt
-
-What architectural uncertainty could invalidate this hypothesis? If it matters to the decision, make it part of the Test & Learn Experiment.
+> Emerging technology enablement guidance for review, not a mandatory delivery policy.

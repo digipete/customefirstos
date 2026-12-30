@@ -1,16 +1,16 @@
 ---
 id: cf-scale
-title: Scaling
-description: Extending what works without losing what made it work.
+title: Technology in scaling
+description: Test reuse and sustainability before extending an approach.
 type: practice
 section: delivery
 status: live
 maturity: emerging
 owner:
   profession: Delivery
-version: 0.4
+version: 0.6
 created: 2026-02-10
-reviewed: 2026-08-14
+reviewed: 2026-12-30
 applies_to:
   - discovery
   - define
@@ -21,24 +21,16 @@ related:
   - cf-lifecycle
 ---
 
-# Scaling
+# Technology in scaling
 
-Scaling asks where else this holds true.
+Technology helps teams understand whether an approach or capability can work in another context.
 
-## Why we do this
+## Our contribution
 
-Scaling before understanding the mechanism reliably reproduces the packaging, not the outcome.
+Test integration assumptions, data differences, load, operational responsibility, security exposure and maintenance. Identify what is reusable and what depends on the original partner or service.
 
-## What this means for us
+## Evidence before promotion
 
-We identify the mechanism behind the result, test it in a second context, and record it as a pattern once independently supported.
+Seek independent support in other engagements before claiming a proven pattern. Record limitations and evidence, and review the increased exposure. A single successful demonstration does not justify a mandated solution across services.
 
-## Good looks like
-
-- mechanism understood, not just the artefact
-- second-context evidence before wide roll-out
-- pattern written to the library
-
-## Anti-patterns
-
-- mandating a solution across services on single-mission evidence
+> Emerging technology enablement guidance for review, not a mandatory delivery policy.

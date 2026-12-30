@@ -1,16 +1,16 @@
 ---
 id: cf-squads
-title: Multidisciplinary Squads
-description: How squads are formed, sized and supported.
+title: Working within multidisciplinary teams
+description: "Technology contributes alongside distinct professional disciplines."
 type: operating-model
 section: operating-model
 status: live
 maturity: emerging
 owner:
   profession: Delivery Management
-version: 0.4
+version: 0.6
 created: 2026-02-10
-reviewed: 2026-08-14
+reviewed: 2026-12-30
 applies_to:
   - discovery
   - define
@@ -21,25 +21,24 @@ related:
   - cf-professions
 ---
 
-# Multidisciplinary Squads
+# Working within multidisciplinary teams
 
-A squad holds all the disciplines needed to move a mission forward without handovers.
+Technology works alongside product, research, service design, content design, delivery management, data and other colleagues. These remain distinct disciplines, not subjects of technology governance.
 
-## Why we do this
+## Shared understanding
 
-Sequential handovers between disciplines are the single most reliable way to slow transformation down and lose context.
+Start from the team’s customer outcome. Surface feasibility, integration, data, security and operability constraints early, with options rather than vetoes. Agree how to resolve dependencies and who owns each decision.
 
-## What this means for us
+## Flexible engagement
 
-Squads are small, stable for the life of a mission, and include the professions the mission actually needs rather than a fixed template.
+Forward deployment can be embedded or targeted. Product enablement works with existing product ownership. Product incubation may become a long-lived product team. Do not mandate a single team size, lifespan or structure.
 
-## Good looks like
+## Work together
 
-- a squad can go from question to evidence without external dependency
-- roles are named individuals, not resourcing categories
-- the squad shares one set of hypotheses
+Pair early on hypotheses and experiments; avoid design-to-engineering handovers that conceal assumptions. Delivery managers coordinate flow; technology makes its constraints visible. Product colleagues own prioritisation with the team, while technology explains trade-offs and sustainability.
 
-## Anti-patterns
+## Boundaries
 
-- part-time squads across five missions
-- design finishing before engineering starts
+Use existing delivery tools and agreed review points. Technology’s OS is not the team’s replacement mission-management system.
+
+> Emerging guidance for human review. This is not an agreed mandatory technology policy. Existing metadata identifies the guidance stewardship role, not a newly assigned individual.

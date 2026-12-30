@@ -2,6 +2,7 @@ import { createFileRoute, Link, notFound } from "@tanstack/react-router";
 import { Shell, Tag } from "@/components/Shell";
 import { dataset } from "@/data/seed";
 import { gbp, investment, valueTotals, costPerLearning } from "@/lib/portfolio";
+import { engagementContext } from "@/lib/enablement";
 import { getDocById } from "@/lib/content";
 
 export const Route = createFileRoute("/missions/$slug")({
@@ -16,6 +17,8 @@ export const Route = createFileRoute("/missions/$slug")({
           meta: [
             { title: `${loaderData.mission.name} — CustomerFirst OS` },
             { name: "description", content: loaderData.mission.description },
+            { property: "og:type", content: "article" },
+            { name: "twitter:card", content: "summary_large_image" },
             { property: "og:title", content: `${loaderData.mission.name} — CustomerFirst OS` },
             { property: "og:description", content: loaderData.mission.description },
           ],
@@ -38,7 +41,7 @@ export const Route = createFileRoute("/missions/$slug")({
       <div className="mx-auto max-w-3xl px-6 py-24">
         <h1 className="text-2xl font-semibold">Mission not found</h1>
         <Link to="/missions" className="mt-4 inline-block underline">
-          All missions
+          All technology engagements
         </Link>
       </div>
     </Shell>
@@ -52,6 +55,7 @@ const strengthTone = (s: string): "positive" | "accent" | "caution" =>
 
 function MissionPage() {
   const { mission: m } = Route.useLoaderData();
+  const engagement = engagementContext(m);
   const hyps = dataset.hypotheses.filter((h) => h.missionId === m.id);
   const exps = dataset.experiments.filter((x) => x.missionId === m.id);
   const decs = dataset.decisions.filter((d) => d.missionId === m.id);
@@ -66,7 +70,7 @@ function MissionPage() {
       <div className="border-b bg-surface">
         <div className="mx-auto max-w-7xl px-6 py-12">
           <Link to="/missions" className="text-sm underline">
-            ← Missions
+            ← Technology engagements
           </Link>
           <div className="mt-4 flex flex-wrap gap-2">
             <Tag
@@ -85,11 +89,34 @@ function MissionPage() {
       </div>
 
       <div className="mx-auto max-w-7xl space-y-14 px-6 py-12">
+        <section className="rounded-xl border bg-surface p-6">
+          <h2 className="text-2xl font-semibold">Technology contribution</h2>
+          <dl className="mt-4 grid gap-4 sm:grid-cols-3">
+            <div>
+              <dt className="text-sm text-muted-foreground">Delivery archetype</dt>
+              <dd>{engagement.archetype ?? "Not yet recorded"}</dd>
+            </div>
+            <div>
+              <dt className="text-sm text-muted-foreground">Engagement summary</dt>
+              <dd>{engagement.summary ?? "Not yet recorded"}</dd>
+            </div>
+            <div>
+              <dt className="text-sm text-muted-foreground">Technology engagement owner</dt>
+              <dd>{engagement.ownerId ? person(engagement.ownerId) : "Not yet recorded"}</dd>
+            </div>
+          </dl>
+          <p className="mt-4 text-sm text-muted-foreground">
+            Technical hypotheses, constraints, risks, experiments and investment have not been
+            separately attributed to technology in these example records. The wider information
+            below is delivery-team context, not technology-owned reporting or a replacement for
+            delivery tools.
+          </p>
+        </section>
         <section>
           <h2 className="text-2xl font-semibold">Current understanding</h2>
           <p className="mt-3 max-w-3xl">{m.currentUnderstanding}</p>
           <p className="mt-3 text-sm text-muted-foreground">
-            Mission owner: {person(m.ownerId)} · Team: {m.team.map(person).join(", ")}
+            Delivery-team mission owner: {person(m.ownerId)} · Team: {m.team.map(person).join(", ")}
           </p>
         </section>
 
@@ -108,7 +135,7 @@ function MissionPage() {
         </section>
 
         <section>
-          <h2 className="text-2xl font-semibold">Mission health</h2>
+          <h2 className="text-2xl font-semibold">Mission health — delivery-team context</h2>
           <p className="mt-2 text-sm text-muted-foreground">
             Nine dimensions, shown separately. There is no single score.
           </p>
@@ -221,7 +248,13 @@ function MissionPage() {
         </section>
 
         <section>
-          <h2 className="text-2xl font-semibold">Economics</h2>
+          <h2 className="text-2xl font-semibold">
+            Wider mission economics — demonstration context
+          </h2>
+          <p className="mt-3 text-sm text-muted-foreground">
+            Fictional whole-mission figures. These cannot be attributed to technology investment,
+            value or performance.
+          </p>
           <dl className="mt-4 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
             <div>
               <dt className="text-sm text-muted-foreground">Invested</dt>
@@ -299,7 +332,7 @@ function MissionPage() {
             </ul>
           </div>
           <div>
-            <h2 className="text-2xl font-semibold">Emerging learning</h2>
+            <h2 className="text-2xl font-semibold">Learning for future engagements</h2>
             <ul className="mt-3 list-disc space-y-2 pl-5 text-sm">
               {m.lessons.map((l) => (
                 <li key={l}>{l}</li>
@@ -335,9 +368,19 @@ function MissionPage() {
                 const doc = getDocById(id);
                 return doc ? (
                   <li key={id}>
-                    <Link to="/how-we-work/$" params={{ _splat: doc.slug }} className="underline">
-                      {doc.title}
-                    </Link>
+                    {doc.section === "technology-architecture" ? (
+                      <Link
+                        to="/technology-architecture/$"
+                        params={{ _splat: doc.slug.replace("technology-architecture/", "") }}
+                        className="underline"
+                      >
+                        {doc.title}
+                      </Link>
+                    ) : (
+                      <Link to="/how-we-work/$" params={{ _splat: doc.slug }} className="underline">
+                        {doc.title}
+                      </Link>
+                    )}
                   </li>
                 ) : null;
               })}

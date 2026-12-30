@@ -1,16 +1,16 @@
 ---
 id: cf-mission-model
-title: Mission Model
-description: What a mission is, how it starts, how it progresses and how it ends.
+title: Technology engagement in missions
+description: "Missions provide the context for technology’s contribution, not a parallel management system."
 type: operating-model
 section: operating-model
 status: live
-maturity: established
+maturity: emerging
 owner:
   profession: Delivery
-version: 0.4
+version: 0.6
 created: 2026-02-10
-reviewed: 2026-08-14
+reviewed: 2026-12-30
 applies_to:
   - discovery
   - define
@@ -22,30 +22,24 @@ related:
   - cf-mission-health
 ---
 
-# Mission Model
+# Technology engagement in missions
 
-A mission is focused multidisciplinary work organised around a customer outcome, not a deliverable.
+A mission is multidisciplinary work organised around customer outcomes. The delivery team owns its mission management, outcomes and wider decisions. The OS helps technology understand and improve its contribution.
 
-## Lifecycle
+## Agree the engagement
 
-```mermaid
-flowchart LR
-A[Discover] --> B[Define] --> C[Experiment] --> D[Deliver] --> E[Measure] --> F[Adapt] --> G[Scale]
-```
+Clarify the problem, customer outcomes, technology contribution, decision rights, partner context and operational responsibilities. Choose an appropriate delivery archetype only when supported by the actual arrangement; unknown values remain not yet recorded.
 
-A mission may also be **paused**, **stopped** or **completed** at any stage. Stopping because evidence disproved the proposition is a successful outcome: it protects investment.
+## Technology-owned information
 
-## What this means for us
+Record technical uncertainties, technology decisions and trade-offs, dependencies, risks, experiments, reusable capabilities and operational readiness where technology maintains them. Keep links to the team’s existing tools rather than duplicating their plans.
 
-We do not report missions as a percentage complete. We report lifecycle stage, current confidence and evidence strength.
+## Delivery-team context
 
-## Good looks like
+Lifecycle stage, wider hypotheses, team confidence, customer measures and mission economics remain useful context. Do not relabel them as technology performance, investment or value without attribution.
 
-- a written problem statement and named intended outcomes
-- hypotheses that could plausibly be wrong
-- a mission owner accountable for decisions, not for optimism
+## Review and learning
 
-## Anti-patterns
+Review the engagement as evidence changes. A decision to stop an unsupported technical approach is valuable learning. Preserve the patterns, constraints and sustainability lessons for future engagements.
 
-- missions defined by the solution they intend to build
-- progress reporting that rises while confidence falls
+> Emerging guidance for human review. This is not an agreed mandatory technology policy. Existing metadata identifies the guidance stewardship role, not a newly assigned individual.

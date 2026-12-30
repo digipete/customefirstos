@@ -1,16 +1,16 @@
 ---
 id: cf-professions
-title: Professions
-description: Professional homes, craft standards and communities of practice.
+title: Professional capability and development
+description: "Develop technology craft across engagements while respecting other professions."
 type: operating-model
 section: operating-model
 status: live
 maturity: emerging
 owner:
   profession: Leadership
-version: 0.4
+version: 0.6
 created: 2026-02-10
-reviewed: 2026-08-14
+reviewed: 2026-12-30
 applies_to:
   - discovery
   - define
@@ -21,25 +21,20 @@ related:
   - cf-squads
 ---
 
-# Professions
+# Professional capability and development
 
-Professions hold the craft: standards, growth, hiring and quality.
+Technology capability improves through practice, peer learning, coaching and evidence from delivery. A community of practice connects engagements without becoming an approval board.
 
-## Why we do this
+## Develop capability
 
-Missions optimise for outcomes now; professions optimise for capability over time. Both are needed.
+Identify skills needed for the current engagement and future sustainability. Share technical approaches, pair on difficult decisions and protect space for learning. Capture reusable knowledge with context, limitations and evidence.
 
-## What this means for us
+## Respect professional homes
 
-Each person has a mission (what they work on) and a profession (how they get better). Communities of practice run across missions.
+Software engineering, architecture, AI and technology-related data work draw on different expertise. Product, research, service design and content design retain their own professional practices. Technology collaborates with them rather than setting their craft standards.
 
-## Good looks like
+## Stewardship
 
-- shared quality bars applied consistently across missions
-- practice guidance updated from real mission evidence
-- time protected for community of practice
+Guidance has a stewardship role, maturity and review date. New proposals are emerging until reviewed; this OS does not invent hiring rules or agreed mandatory standards.
 
-## Anti-patterns
-
-- professions functioning as approval boards
-- craft standards that exist only verbally
+> Emerging guidance for human review. This is not an agreed mandatory technology policy. Existing metadata identifies the guidance stewardship role, not a newly assigned individual.

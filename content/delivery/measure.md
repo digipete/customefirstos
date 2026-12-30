@@ -1,16 +1,16 @@
 ---
 id: cf-measure
-title: Measurement
-description: Checking whether the outcome actually moved.
+title: Technology in measurement
+description: Gather technical evidence while using customer outcomes as context.
 type: practice
 section: delivery
 status: live
 maturity: emerging
 owner:
   profession: Delivery
-version: 0.4
+version: 0.6
 created: 2026-02-10
-reviewed: 2026-08-14
+reviewed: 2026-12-30
 applies_to:
   - discovery
   - define
@@ -21,25 +21,16 @@ related:
   - cf-lifecycle
 ---
 
-# Measurement
+# Technology in measurement
 
-Measurement closes the gap between intent and effect.
+Technology supports teams in understanding what actually changed. CustomerFirst outcome and satisfaction reporting remain separate capabilities.
 
-## Why we do this
+## Our contribution
 
-Without measurement, delivered output is indistinguishable from delivered value.
+Capture relevant technical observations: reliability, performance, integration failures, recovery behaviour, access friction and the results of experiments. Agree useful measures with operational and data colleagues rather than inventing a composite score.
 
-## What this means for us
+## Attribution
 
-We measure the named outcome, record the evidence and update value confidence honestly.
+Distinguish technical evidence from wider mission outcomes. Do not claim mission savings or customer improvements as technology value without supporting attribution. Negative results deserve the same care as positive ones.
 
-## Good looks like
-
-- baseline captured before the change
-- value states moved only when evidence supports it
-- negative results published
-
-## Anti-patterns
-
-- success declared at go-live
-- benefits claimed from modelled figures
+> Emerging technology enablement guidance for review, not a mandatory delivery policy.

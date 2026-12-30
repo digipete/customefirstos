@@ -37,3 +37,7 @@ Use only the prompts that matter to the decision and exposure. This is not an ap
 - What happens if the experiment succeeds?
 
 Record answers in the existing Test & Learn Experiment material rather than producing a separate architecture pack.
+
+## Technology enablement context
+
+Use this portable template within the delivery team’s existing records, not a parallel mission-management process. Identify technology’s contribution separately from wider team ownership; keep sensitive material out of the public OS.

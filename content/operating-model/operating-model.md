@@ -1,16 +1,16 @@
 ---
 id: cf-operating-model
-title: Operating Model
-description: "How CustomerFirst is organised: missions, squads, professions and leadership."
+title: Technology operating model
+description: "A shared operating system supports different ways of deploying technology capability."
 type: operating-model
 section: operating-model
 status: live
-maturity: established
+maturity: emerging
 owner:
   profession: Leadership
-version: 0.4
+version: 0.6
 created: 2026-02-10
-reviewed: 2026-08-14
+reviewed: 2026-12-30
 applies_to:
   - discovery
   - define
@@ -24,33 +24,28 @@ related:
   - cf-leadership
 ---
 
-# Operating Model
+# Technology operating model
 
-CustomerFirst is organised around missions, staffed by multidisciplinary squads, supported by professions and enabled by minimum viable governance.
+Technology organises and deploys its capability to support missions, products and partner organisations. It does not define the organisation or standards of other professions.
 
-```mermaid
-flowchart TD
-L[Leadership sets direction] --> M[Missions own outcomes]
-P[Professions own craft] --> S[Squads]
-S --> M
-M --> E[Evidence]
-E --> D[Decisions]
-D --> O[Outcomes]
-O --> K[Patterns and OS improvement]
-K --> L
+## One foundation, three delivery archetypes
+
+```technology-model
+
 ```
 
-## What this means for us
+## How we exercise capability
 
-Missions are temporary and outcome-shaped. Professions are permanent and craft-shaped. Nobody reports to a project plan.
+The OS connects technology philosophy, architecture and engineering, decision-making, environments, experimentation, reusable patterns and collective learning. Delivery teams retain ownership of their outcomes, priorities and wider delivery management.
 
-## Good looks like
+Engagement arrangements should make purpose, boundaries, decision rights, dependencies, operational responsibility and review points explicit. Use the partner’s existing delivery tools rather than creating a parallel plan.
 
-- every person knows their mission outcome and their profession home
-- decisions are taken at the level with the most evidence
-- the operating model changes through reviewed pull requests
+## Adapt, do not standardise every team
 
-## Anti-patterns
+Choose an engagement approach with the delivery team or product owner. The archetypes are not sequential stages or mandatory team structures. Unknown arrangements remain unrecorded rather than being inferred from mission names.
 
-- permanent missions
-- professions acting as approval gates
+## Learn through delivery
+
+Return evidence and experience to reviewed guidance. An engagement should leave both collective technology capability and the partner’s ability to operate and evolve the service stronger.
+
+> Emerging guidance for human review. This is not an agreed mandatory technology policy. Existing metadata identifies the guidance stewardship role, not a newly assigned individual.

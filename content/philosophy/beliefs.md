@@ -1,16 +1,16 @@
 ---
 id: cf-beliefs
-title: Beliefs
-description: The working assumptions underneath the CustomerFirst operating model.
+title: Technology beliefs
+description: "Testable beliefs about effective technology enablement."
 type: philosophy
 section: philosophy
 status: live
 maturity: emerging
 owner:
   profession: Leadership
-version: 0.4
+version: 0.6
 created: 2026-02-10
-reviewed: 2026-08-14
+reviewed: 2026-12-30
 applies_to:
   - discovery
   - define
@@ -22,26 +22,20 @@ related:
   - cf-manifesto
 ---
 
-# Beliefs
+# Technology beliefs
 
-Our operating model rests on a small number of beliefs. They are assumptions, so they are testable.
+Our beliefs guide technology’s contribution, not the practices of every profession. They are assumptions to test against delivery experience.
 
-## Why we do this
+- Understanding the customer outcome helps us avoid solving the wrong technical problem.
+- Multidisciplinary collaboration improves technical trade-offs more than sequential handovers.
+- Small, safe experiments can reduce uncertainty before expensive commitments.
+- Existing capabilities are worth exploring before creating new ones.
+- Constraints may be technical, organisational, commercial or policy-related; technology cannot resolve all of them alone.
+- Disproved hypotheses and decisions not to proceed are valuable learning.
+- Partner ownership, operability and skills matter as much as initial implementation.
 
-Naming beliefs makes them challengeable. A belief that no mission ever contradicts is probably useful. A belief contradicted repeatedly should be revised in the open.
+## How we learn
 
-## What this means for us
+Record evidence that challenges a belief as carefully as evidence that supports it. Propose changes through reviewed Markdown pull requests, rather than using beliefs to close down debate.
 
-We write beliefs down, tie guidance back to them, and revisit them when operational evidence conflicts.
-
-## Good looks like
-
-- uncertainty is reduced most cheaply early
-- multidisciplinary teams make better trade-offs than sequential handovers
-- most delivery constraints are organisational, not technical
-- stopping work on good evidence protects value
-
-## Anti-patterns
-
-- beliefs used to close down debate
-- beliefs that cannot be contradicted by any observation
+> Emerging guidance for human review. This is not an agreed mandatory technology policy. Existing metadata identifies the guidance stewardship role, not a newly assigned individual.

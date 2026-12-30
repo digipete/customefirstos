@@ -1,16 +1,16 @@
 ---
 id: cf-lifecycle
-title: Delivery Lifecycle
-description: The seven stages of a CustomerFirst mission and what each stage is for.
+title: Technology across the delivery lifecycle
+description: Technology contributes throughout delivery, without creating separate phase gates.
 type: practice
 section: delivery
 status: live
-maturity: established
+maturity: emerging
 owner:
   profession: Delivery
-version: 0.4
+version: 0.6
 created: 2026-02-10
-reviewed: 2026-08-14
+reviewed: 2026-12-30
 applies_to:
   - discovery
   - define
@@ -23,30 +23,26 @@ related:
   - cf-continuous-architecture
 ---
 
-# Delivery Lifecycle
+# Technology across the delivery lifecycle
 
-Each stage exists to answer a different question.
+The multidisciplinary delivery team owns its lifecycle. Technology contributes throughout, not only after requirements are handed over.
 
-| Stage      | Question it answers                                  |
-| ---------- | ---------------------------------------------------- |
-| Discover   | What is actually happening for customers?            |
-| Define     | What outcome are we pursuing, and what must be true? |
-| Experiment | Which assumptions survive contact with reality?      |
-| Deliver    | Can we make the change work in service?              |
-| Measure    | Did the outcome move?                                |
-| Adapt      | What do we change given the evidence?                |
-| Scale      | Where else does this hold?                           |
+| Delivery context | Technology contribution |
+| --- | --- |
+| Discover | Understand existing capability, data, feasibility and partner constraints |
+| Define | Frame technical hypotheses, credible options and decision ownership |
+| Experiment | Enable bounded tests of uncertainty with guardrails and evidence |
+| Deliver | Implement safe changes with integration, recovery and operability |
+| Measure | Observe technical behaviour and use customer outcomes as context |
+| Adapt | Change choices as evidence challenges assumptions |
+| Scale | Test reuse, independence and sustainability in new contexts |
 
-```mermaid
-flowchart TD
-N[Customer need] --> M[Mission] --> H[Hypothesis] --> X[Experiment] --> E[Evidence] --> D[Decision] --> O[Outcome] --> L[Learning] --> OS[CustomerFirst OS]
-```
+## Continuous contribution
 
-## Anti-patterns
+Architecture supports decisions across the lifecycle. Engineering, experimentation, data and trust considerations stay connected. These are not mandatory technology stage gates and do not prescribe other professions’ processes.
 
-- treating stages as sign-off gates
-- moving to Deliver with untested primary hypotheses
+## Learning
 
-## Architecture throughout delivery
+Delivery experience feeds back into the technology OS. Review practices and patterns with evidence so future engagements benefit.
 
-Architecture is continuous across the lifecycle. It helps teams frame decisions, expose uncertainty, shape experiments and adapt choices as evidence changes.
+> Emerging technology enablement guidance for review, not a mandatory delivery policy.

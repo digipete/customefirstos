@@ -1,16 +1,16 @@
 ---
 id: cf-manifesto
-title: CustomerFirst Manifesto
-description: What we value when the trade-offs get difficult.
+title: Technology manifesto
+description: "What technology values when delivery trade-offs are difficult."
 type: philosophy
 section: philosophy
 status: live
-maturity: established
+maturity: emerging
 owner:
   profession: Leadership
-version: 0.4
+version: 0.6
 created: 2026-02-10
-reviewed: 2026-08-14
+reviewed: 2026-12-30
 applies_to:
   - discovery
   - define
@@ -22,17 +22,18 @@ related:
   - cf-principles
 ---
 
-# CustomerFirst Manifesto
+# Technology manifesto
 
 We value:
 
-- **Customer outcomes** over delivery milestones
-- **Evidence** over confident opinion
-- **Small deliberate experiments** over large committed plans
-- **Decisions with owners** over consensus without accountability
-- **Reusable learning** over one-off success
-- **Portable knowledge** over tooling convenience
+- **What we enable others to achieve** over the volume of technology we build.
+- **Customer and delivery outcomes** over technical novelty.
+- **Evidence and explicit uncertainty** over confident technical opinion.
+- **Small safe decisions** over premature commitments.
+- **Working with other professions** over defining their ways of working.
+- **Reusable capability and partner ownership** over dependency on us.
+- **Portable, reviewed knowledge** over undocumented tooling convenience.
 
-There is value in the items on the right. We weigh the items on the left more heavily when we must choose.
+There is value in the items on the right. These preferences support judgement rather than replacing it. Delivery evidence should change this manifesto when it no longer helps.
 
-> This is evolving guidance. It is expected to change as missions produce evidence about what actually works here.
+> Emerging guidance for human review. This is not an agreed mandatory technology policy. Existing metadata identifies the guidance stewardship role, not a newly assigned individual.
